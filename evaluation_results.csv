@@ -1,0 +1,13 @@
+Metric,Value
+Test Accuracy,0.7833333333333333
+Precision,0.7428571428571429
+Recall,0.8666666666666667
+Specificity,0.7
+F1-score,0.8
+Test Loss,0.48573043942451477
+Training Loss,0.45056217908859253
+Validation Loss,0.3122081160545349
+Training Time (seconds),62.706233501434326
+Model Size (MiB),37.868855476379395
+Inference Time (ms),48.11078656663691
+Total Parameters,3304193.0
